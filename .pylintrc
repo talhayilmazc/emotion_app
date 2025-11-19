@@ -1,0 +1,16 @@
+[MASTER]
+ignore=venv,.venv
+
+[MESSAGES CONTROL]
+disable=
+    C0114,
+    R0903
+
+[FORMAT]
+max-line-length=100
+
+[BASIC]
+good-names=i,j,k,_,app
+
+[DESIGN]
+max-args=5
